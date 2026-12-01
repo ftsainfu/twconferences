@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30 10:44:42 UTC+08:00",
+  "generated_at": "2026-12-01 17:57:43 UTC+08:00",
   "candidates": [
     {
       "id": "reference-business-stust-edu-tw-13a51a40",
@@ -112,7 +112,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -244,7 +244,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -367,13 +367,71 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
       "acceptance_notification_date": "2026-11-22",
       "auto_verified_at": "2026-10-16",
       "last_attempted_at": "2026-10-16",
+      "check_status": "ok",
+      "check_error": "",
+      "auto_verify_status": "auto_verified",
+      "auto_verify_note": "已自動升級。"
+    },
+    {
+      "id": "organizer-www-nstc-gov-tw-4dfbd1a3",
+      "title": "【徵稿】2027年臺灣資訊管理夏季研討會（TSWIM 2027）敬邀踴躍投稿與蒞臨交流",
+      "organizer": "國家科學及技術委員會活動訊息（第 1 頁）",
+      "homepage_url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
+      "submission_url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
+      "registration_url": "",
+      "event_start": "2027-06-30",
+      "event_end": "2027-06-30",
+      "location": "台北",
+      "submission_deadline": "2027-01-31",
+      "submission_fee": "",
+      "registration_fee": "",
+      "publication_opportunities": [],
+      "fields": [
+        "管理",
+        "資訊管理"
+      ],
+      "presentation_formats": [
+        "other"
+      ],
+      "presentation_languages": [
+        "en"
+      ],
+      "attention_notes": [
+        "由「國家科學及技術委員會活動訊息（第 1 頁）」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。",
+        "本項目由每日更新自動驗證升級；使用前仍建議開啟官方頁確認最新公告。"
+      ],
+      "last_checked": "2026-11-30",
+      "last_changed": "2026-11-06",
+      "change_status": "new",
+      "change_label": "自動升級",
+      "change_summary": "每日更新已自動驗證官方頁、日期、地點、領域與發表資訊後升級為正式收錄。",
+      "review_status": "verified",
+      "discovered_from_url": "https://www.nstc.gov.tw/folksonomy/list/e25373b0-6a33-4a48-ae74-85cae48f1b72?l=ch",
+      "evidence_sources": [
+        {
+          "name": "國家科學及技術委員會活動訊息（第 1 頁）",
+          "url": "https://www.nstc.gov.tw/folksonomy/list/e25373b0-6a33-4a48-ae74-85cae48f1b72?l=ch",
+          "type": "government"
+        }
+      ],
+      "evidence_source_count": 1,
+      "independent_source_count": 1,
+      "is_corroborated": false,
+      "first_seen": "2026-11-06",
+      "last_seen": "2026-12-01",
+      "candidate_status": "auto_verified",
+      "review_notes": "",
+      "is_stale": false,
+      "acceptance_notification_date": "2027-03-31",
+      "auto_verified_at": "2026-11-30",
+      "last_attempted_at": "2026-11-30",
       "check_status": "ok",
       "check_error": "",
       "auto_verify_status": "auto_verified",
@@ -407,7 +465,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -424,10 +482,12 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
+      "auto_verify_status": "needs_review",
+      "auto_verify_note": "候選頁無法讀取：<urlopen error curl: (6) Could not resolve host: sysi.nccu.edu.tw>",
       "information_quality": {
         "score": 2,
         "max_score": 5,
@@ -466,7 +526,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -483,7 +543,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -524,7 +584,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -541,10 +601,12 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
+      "auto_verify_status": "needs_review",
+      "auto_verify_note": "頁面未通過商管正式研討會語意檢查。",
       "information_quality": {
         "score": 1,
         "max_score": 5,
@@ -581,7 +643,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -598,7 +660,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -638,7 +700,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -655,7 +717,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -695,7 +757,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -712,7 +774,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -752,7 +814,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
+      "last_checked": "2026-12-01",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -769,7 +831,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1088,8 +1150,8 @@
       "attention_notes": [
         "由「逢甲大學商學院」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1106,7 +1168,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-07-16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1255,8 +1317,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1272,7 +1334,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1499,8 +1561,8 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1516,7 +1578,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1556,8 +1618,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1573,7 +1635,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1725,8 +1787,8 @@
       "attention_notes": [
         "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1743,7 +1805,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-15",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1782,8 +1844,8 @@
       "attention_notes": [
         "由「臺大管理論叢」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1800,7 +1862,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1917,7 +1979,7 @@
       "last_seen": "2026-11-30",
       "candidate_status": "pending",
       "review_notes": "",
-      "is_stale": false,
+      "is_stale": true,
       "auto_verify_status": "needs_review",
       "auto_verify_note": "未能自動確認商管相關領域。",
       "information_quality": {
@@ -1953,8 +2015,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-30",
+      "last_checked": "2026-12-01",
+      "last_changed": "2026-12-01",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1970,7 +2032,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-11-04",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1982,64 +2044,6 @@
         "label": "資料不足",
         "criteria": []
       }
-    },
-    {
-      "id": "organizer-www-nstc-gov-tw-4dfbd1a3",
-      "title": "【徵稿】2027年臺灣資訊管理夏季研討會（TSWIM 2027）敬邀踴躍投稿與蒞臨交流",
-      "organizer": "國家科學及技術委員會活動訊息（第 1 頁）",
-      "homepage_url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
-      "submission_url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
-      "registration_url": "",
-      "event_start": "2027-06-30",
-      "event_end": "2027-06-30",
-      "location": "台北",
-      "submission_deadline": "2027-01-31",
-      "submission_fee": "",
-      "registration_fee": "",
-      "publication_opportunities": [],
-      "fields": [
-        "管理",
-        "資訊管理"
-      ],
-      "presentation_formats": [
-        "other"
-      ],
-      "presentation_languages": [
-        "en"
-      ],
-      "attention_notes": [
-        "由「國家科學及技術委員會活動訊息（第 1 頁）」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。",
-        "本項目由每日更新自動驗證升級；使用前仍建議開啟官方頁確認最新公告。"
-      ],
-      "last_checked": "2026-11-30",
-      "last_changed": "2026-11-06",
-      "change_status": "new",
-      "change_label": "自動升級",
-      "change_summary": "每日更新已自動驗證官方頁、日期、地點、領域與發表資訊後升級為正式收錄。",
-      "review_status": "verified",
-      "discovered_from_url": "https://www.nstc.gov.tw/folksonomy/list/e25373b0-6a33-4a48-ae74-85cae48f1b72?l=ch",
-      "evidence_sources": [
-        {
-          "name": "國家科學及技術委員會活動訊息（第 1 頁）",
-          "url": "https://www.nstc.gov.tw/folksonomy/list/e25373b0-6a33-4a48-ae74-85cae48f1b72?l=ch",
-          "type": "government"
-        }
-      ],
-      "evidence_source_count": 1,
-      "independent_source_count": 1,
-      "is_corroborated": false,
-      "first_seen": "2026-11-06",
-      "last_seen": "2026-11-30",
-      "candidate_status": "auto_verified",
-      "review_notes": "",
-      "is_stale": false,
-      "acceptance_notification_date": "2027-03-31",
-      "auto_verified_at": "2026-11-30",
-      "last_attempted_at": "2026-11-30",
-      "check_status": "ok",
-      "check_error": "",
-      "auto_verify_status": "auto_verified",
-      "auto_verify_note": "已自動升級。"
     },
     {
       "id": "organizer-ibm-nycu-edu-tw-cf68d72c",
