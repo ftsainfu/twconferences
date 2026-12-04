@@ -7,12 +7,12 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-06-05",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (22) The requested URL returned error: 404>",
       "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw"
     },
     "must-2026-icmsi": {
-      "hash": "faf54fbe3b34c88b0f9972b0fc763fd04c6087a244ea61b7db1a708914614c0b",
+      "hash": "53d73ee1daa3e06a4c62b8cdd154601f6d56063809783ed08550f8663bed125a",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -73,8 +73,8 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-11-04",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/"
     },
     "fgu-2026-sme-management": {
@@ -84,8 +84,8 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-12-04",
       "last_status": "changed",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds>",
       "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621"
     },
     "ntub-2026-digital-business": {
@@ -177,7 +177,7 @@
       "url": "https://www.finance.org.tw/fnmeeting_year_item/77"
     },
     "stust-2026-business-decision": {
-      "hash": "45dac3a12535e8b790757668bc638052b6be5b1802977fd05ceb18789d4bf401",
+      "hash": "6923fbb8382b6c4f3800f7fcc298b08afe9006781667c4cf57fd1d5c83c78fa0",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -254,7 +254,7 @@
       "url": "https://www.finance.org.tw/fnnews/21"
     },
     "must-2025-icmsi": {
-      "hash": "b903593438aa63f1f31f53ae221540ef376631c6f73e6c3c9d3aa573bc804022",
+      "hash": "c2589f9dfdc8575e2ebad8fe21b5660482767f212d869bebf1e49631724e92a9",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -298,7 +298,7 @@
       "url": "https://irnas.just.edu.tw/conference/public/confer2023/V_MR1"
     },
     "uch-2024-management-practice": {
-      "hash": "8f841ccf8f668ee5347fa39261b92eeca3b7ca35bf4899dd349808e0f89ab2ee",
+      "hash": "28fd5ba1cc1f046adc0036246e86f863c57de20c9eada5be4c5c1ac68115169d",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -309,7 +309,7 @@
       "url": "https://www.fd.uch.edu.tw/zh_tw/nmpas2024"
     },
     "uch-2023-management-practice": {
-      "hash": "f538b07900e530e6e61285a456348b04f675024125cb330cbdba40bbfa088bbd",
+      "hash": "e6b2fb2fa98611b0886fce6f0ffaf01c19ab7c2f6934e1a8344fff4fefd6152d",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -337,8 +337,8 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-10-16",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw"
     },
     "cyut-2025-finance-theory-practice": {
@@ -348,8 +348,8 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-07-21",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw"
     },
     "tiibs-2023-business-management": {
@@ -375,7 +375,7 @@
       "url": "https://irnas.just.edu.tw/conference/2026/"
     },
     "uch-2026-management-practice": {
-      "hash": "032c77b7a800c4da55c6a55b70ed8275ba70fbc053c58d01e4e900efe2db0693",
+      "hash": "11904ab2a90f1127f5430c76466c9d24094c9e99cda167c9153544d052853c07",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
@@ -392,8 +392,8 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-08-17",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds>",
       "url": "https://ifba.ctbc.edu.tw/ifba2026/website/index.html"
     },
     "chihlee-2026-business-management-practice": {
@@ -402,7 +402,7 @@
       "last_successful_at": "2026-12-04",
       "last_checked": "2026-12-04",
       "last_changed": "2026-12-04",
-      "last_status": "changed",
+      "last_status": "unchanged",
       "check_status": "ok",
       "last_error": "",
       "url": "https://bm100.chihlee.edu.tw/p/403-1023-11-1.php?Lang=zh-tw"
@@ -415,7 +415,7 @@
       "last_changed": "2026-08-17",
       "last_status": "unchanged",
       "check_status": "error",
-      "last_error": "<urlopen error curl: (28) Resolving timed out after 10002 milliseconds\ncurl: (6) Could not resolve host: bms.ocu.edu.tw\ncurl: (6) Could not resolve host: bms.ocu.edu.tw>",
+      "last_error": "<urlopen error curl: (28) Resolving timed out after 10000 milliseconds\ncurl: (28) Resolving timed out after 10001 milliseconds\ncurl: (28) Resolving timed out after 10000 milliseconds>",
       "url": "https://bms.ocu.edu.tw/p/412-1016-6104.php?Lang=zh-tw"
     },
     "ntub-2026-international-business-forum": {
@@ -469,19 +469,19 @@
       "last_checked": "2026-12-04",
       "last_changed": "2026-11-26",
       "last_status": "unchanged",
-      "check_status": "ok",
-      "last_error": "",
+      "check_status": "error",
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "url": "https://www.acc.ntpu.edu.tw/news.php?id=69&ids=2"
     },
     "nkuht-2026-tourism-hospitality-sustainability": {
       "hash": "164d70e7521884783b5222c2c64be069095261849d6761629fa6ffdb57877432",
       "last_attempted_at": "2026-12-04",
-      "last_successful_at": "2026-12-03",
-      "last_checked": "2026-12-03",
+      "last_successful_at": "2026-12-04",
+      "last_checked": "2026-12-04",
       "last_changed": "2026-09-25",
       "last_status": "unchanged",
-      "check_status": "error",
-      "last_error": "<urlopen error curl: (22) The requested URL returned error: 404>",
+      "check_status": "ok",
+      "last_error": "",
       "url": "https://sca.nkuht.edu.tw/p/406-1026-42910%2Cr41.php?Lang=zh-tw"
     }
   },
@@ -536,19 +536,19 @@
     },
     "nqu-2026-management:homepage_url:https://management.nqu.edu.tw/p/406-1006-28000,r17.php": {
       "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (22) The requested URL returned error: 404>"
     },
     "nqu-2026-management:submission_url:https://management.nqu.edu.tw/p/406-1006-28000,r17.php": {
       "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (22) The requested URL returned error: 404>"
     },
     "must-2026-icmsi:homepage_url:https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367": {
       "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367",
@@ -624,26 +624,26 @@
     },
     "urltw-2026-business-paper:homepage_url:https://www.conference.url.tw/main": {
       "url": "https://www.conference.url.tw/main/",
-      "status": "warning",
+      "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-03",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "<urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>"
     },
     "urltw-2026-business-paper:submission_url:https://www.conference.url.tw/main": {
       "url": "https://www.conference.url.tw/main/",
-      "status": "warning",
+      "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-03",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "<urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>"
     },
     "urltw-2026-business-paper:registration_url:https://www.conference.url.tw/main": {
       "url": "https://www.conference.url.tw/main/",
-      "status": "warning",
+      "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-03",
-      "consecutive_failures": 1,
+      "consecutive_failures": 2,
       "last_error": "<urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>"
     },
     "papertone-2026-business-law:homepage_url:https://papertone.net": {
@@ -672,43 +672,43 @@
     },
     "mcu-2026-economics-trade-management:homepage_url:https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management": {
       "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "mcu-2026-economics-trade-management:submission_url:https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management": {
       "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "mcu-2026-economics-trade-management:registration_url:https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management": {
       "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "fgu-2026-sme-management:homepage_url:https://management.fgu.edu.tw/zh_tw/honor/-7896621": {
       "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds>"
     },
     "fgu-2026-sme-management:submission_url:https://management.fgu.edu.tw/zh_tw/honor/-7896621": {
       "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds>"
     },
     "ntub-2026-cbpm:homepage_url:https://sites.google.com/ntub.edu.tw/cbpm-2025/首頁": {
       "url": "https://sites.google.com/ntub.edu.tw/cbpm-2025/%E9%A6%96%E9%A0%81?authuser=1",
@@ -1168,27 +1168,27 @@
     },
     "cyut-2025-finance-theory-practice:homepage_url:https://finance.cyut.edu.tw/p/404-1025-34618.php": {
       "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "cyut-2025-finance-theory-practice:submission_url:https://finance.cyut.edu.tw/p/404-1025-34618.php": {
       "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "cyut-2025-finance-theory-practice:registration_url:https://finance.cyut.edu.tw/p/404-1025-34618.php": {
       "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "tiibs-2023-business-management:homepage_url:https://crrmba.pccu.edu.tw/p/406-1188-110527,r823.php": {
       "url": "https://crrmba.pccu.edu.tw/p/406-1188-110527%2Cr823.php?Lang=zh-tw",
@@ -1272,27 +1272,27 @@
     },
     "cabmt-2023-annual:homepage_url:https://fn.lhu.edu.tw/p/404-1008-17164.php": {
       "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "cabmt-2023-annual:submission_url:https://fn.lhu.edu.tw/p/404-1008-17164.php": {
       "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "cabmt-2023-annual:registration_url:https://fn.lhu.edu.tw/p/404-1008-17164.php": {
       "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "must-2026-icmsi:submission_url:https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367": {
       "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367",
@@ -1464,11 +1464,11 @@
     },
     "ctbc-2026-ifba:homepage_url:https://ifba.ctbc.edu.tw/ifba2026/website/index.html": {
       "url": "https://ifba.ctbc.edu.tw/ifba2026/website/index.html",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds>"
     },
     "ctbc-2026-ifba:submission_url:https://forms.gle/Ro4fmxWc6sZhxkWU9": {
       "url": "https://forms.gle/Ro4fmxWc6sZhxkWU9",
@@ -1496,11 +1496,11 @@
     },
     "ocu-2026-icbee:homepage_url:https://bms.ocu.edu.tw/p/412-1016-6104.php": {
       "url": "https://bms.ocu.edu.tw/p/412-1016-6104.php?Lang=zh-tw",
-      "status": "warning",
+      "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-03",
-      "consecutive_failures": 1,
-      "last_error": "<urlopen error curl: (28) Resolving timed out after 10002 milliseconds\ncurl: (6) Could not resolve host: bms.ocu.edu.tw\ncurl: (6) Could not resolve host: bms.ocu.edu.tw>"
+      "consecutive_failures": 2,
+      "last_error": "<urlopen error curl: (28) Resolving timed out after 10000 milliseconds\ncurl: (28) Resolving timed out after 10001 milliseconds\ncurl: (28) Resolving timed out after 10000 milliseconds>"
     },
     "ntub-2026-international-business-forum:homepage_url:https://ib.ntub.edu.tw/p/404-1039-116270.php": {
       "url": "https://ib.ntub.edu.tw/p/404-1039-116270.php?Lang=zh-tw",
@@ -1515,7 +1515,7 @@
       "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-10-12",
-      "consecutive_failures": 52,
+      "consecutive_failures": 53,
       "last_error": "<urlopen error curl: (22) The requested URL returned error: 403>"
     },
     "mcut-2026-formosa-management-innovation:homepage_url:https://bm.mcut.edu.tw/p/405-1046-75405,c3112.php": {
@@ -1576,11 +1576,11 @@
     },
     "chapf-2026-annual:homepage_url:https://www.acc.ntpu.edu.tw/news.php?id=69&ids=2": {
       "url": "https://www.acc.ntpu.edu.tw/news.php?id=69&ids=2",
-      "status": "ok",
+      "status": "warning",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-12-04",
-      "consecutive_failures": 0,
-      "last_error": ""
+      "consecutive_failures": 1,
+      "last_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>"
     },
     "nkuht-2026-tourism-hospitality-sustainability:homepage_url:https://gitm.nkuht.edu.tw/p/406-1022-43037,r614.php": {
       "url": "https://gitm.nkuht.edu.tw/p/406-1022-43037%2Cr614.php?Lang=zh-tw",
@@ -1595,7 +1595,7 @@
       "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-11-03",
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "last_error": "<urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>"
     },
     "papertone-2026-business-law:submission_url:http://papertone.net": {
@@ -1603,7 +1603,7 @@
       "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-11-03",
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "last_error": "<urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>"
     },
     "papertone-2026-business-law:registration_url:http://papertone.net": {
@@ -1611,16 +1611,16 @@
       "status": "broken",
       "last_attempted_at": "2026-12-04",
       "last_successful_at": "2026-11-03",
-      "consecutive_failures": 30,
+      "consecutive_failures": 31,
       "last_error": "<urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>"
     },
     "nkuht-2026-tourism-hospitality-sustainability:homepage_url:https://sca.nkuht.edu.tw/p/406-1026-42910,r41.php": {
       "url": "https://sca.nkuht.edu.tw/p/406-1026-42910%2Cr41.php?Lang=zh-tw",
-      "status": "warning",
+      "status": "ok",
       "last_attempted_at": "2026-12-04",
-      "last_successful_at": "2026-12-03",
-      "consecutive_failures": 1,
-      "last_error": "<urlopen error curl: (22) The requested URL returned error: 404>"
+      "last_successful_at": "2026-12-04",
+      "consecutive_failures": 0,
+      "last_error": ""
     },
     "organizer-www-nstc-gov-tw-ea1a9a78:homepage_url:https://www.nstc.gov.tw/folksonomy/detail/6f56566d-b9a1-4e64-baf3-0ceadf3950aa?l=ch": {
       "url": "https://www.nstc.gov.tw/folksonomy/detail/6f56566d-b9a1-4e64-baf3-0ceadf3950aa?l=ch",

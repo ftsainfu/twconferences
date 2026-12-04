@@ -1,30 +1,44 @@
 {
-  "generated_at": "2026-12-04 05:02:07 UTC+08:00",
+  "generated_at": "2026-12-04 18:46:30 UTC+08:00",
   "source_count": 91,
   "errors": [
+    "cabmt-2023-annual: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "cyut-2025-finance-theory-practice: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "nqu-2026-management: <urlopen error curl: (22) The requested URL returned error: 404>",
     "urltw-2026-business-paper: <urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>",
     "papertone-2026-business-law: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
-    "ocu-2026-icbee: <urlopen error curl: (28) Resolving timed out after 10002 milliseconds\ncurl: (6) Could not resolve host: bms.ocu.edu.tw\ncurl: (6) Could not resolve host: bms.ocu.edu.tw>",
-    "nkuht-2026-tourism-hospitality-sustainability: <urlopen error curl: (22) The requested URL returned error: 404>",
+    "mcu-2026-economics-trade-management: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "fgu-2026-sme-management: <urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds>",
+    "ctbc-2026-ifba: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds>",
+    "ocu-2026-icbee: <urlopen error curl: (28) Resolving timed out after 10000 milliseconds\ncurl: (28) Resolving timed out after 10001 milliseconds\ncurl: (28) Resolving timed out after 10000 milliseconds>",
+    "chapf-2026-annual: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "urltw-2026-business-paper.homepage_url: <urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>",
+    "urltw-2026-business-paper.submission_url: <urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>",
+    "urltw-2026-business-paper.registration_url: <urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>",
     "papertone-2026-business-law.homepage_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
     "papertone-2026-business-law.submission_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
     "papertone-2026-business-law.registration_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
+    "ocu-2026-icbee.homepage_url: <urlopen error curl: (28) Resolving timed out after 10000 milliseconds\ncurl: (28) Resolving timed out after 10001 milliseconds\ncurl: (28) Resolving timed out after 10000 milliseconds>",
     "ntub-2026-international-business-forum.registration_url: <urlopen error curl: (22) The requested URL returned error: 403>"
   ],
   "warnings": [
     "organizer:龍華科技大學企業管理系: <urlopen error curl: (60) SSL certificate OpenSSL verify result: certificate has expired (10)\nMore details here: https://curl.se/docs/sslcerts.html\n\ncurl failed to verify the legitimacy of the server and therefore could not\nestablish a secure connection to it. To learn more about this situation and\nhow to fix it, please visit the webpage mentioned above.>",
     "organizer:開南大學商學院: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
-    "organizer:中華民國多國籍企業研究學會: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "organizer:銘傳大學國際企業學系: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "organizer:佛光大學管理學系: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "organizer:中華民國多國籍企業研究學會: <urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "organizer:中華民國管理科學學會: <urlopen error curl: (28) Connection timed out after 10001 milliseconds>",
     "reference:SSRN Conferences: <urlopen error curl: (22) The requested URL returned error: 403>",
-    "historical_backfill:中華民國多國籍企業研究學會活動資訊: <urlopen error curl: (28) Connection timed out after 10002 milliseconds>"
+    "historical_backfill:中華民國多國籍企業研究學會活動資訊: <urlopen error curl: (28) Connection timed out after 10002 milliseconds>",
+    "historical_backfill:國立臺灣海洋大學商船系活動公告: <urlopen error curl: (28) Connection timed out after 10000 milliseconds>"
   ],
   "health": {
     "status": "degraded",
-    "source_error_count": 4,
-    "link_error_count": 4,
-    "discovery_warning_count": 5,
+    "source_error_count": 10,
+    "link_error_count": 8,
+    "discovery_warning_count": 9,
     "verified_count": 48,
-    "candidate_count": 15
+    "candidate_count": 14
   },
   "conferences": [
     {
@@ -829,50 +843,48 @@
         "人力資源"
       ],
       "presentation_formats": [
-        "oral",
-        "poster"
+        "oral"
       ],
       "presentation_languages": [
-        "en",
         "zh"
       ],
       "attention_notes": [
         "歷史資料回填：官方頁列論文收錄截止名單確認延期至 2023-11-12。"
       ],
-      "acceptance_notification_date": "",
-      "submission_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+      "submission_fee": "",
       "last_changed": "2026-10-16",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "registration_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 5,
         "max_score": 5,
@@ -909,46 +921,45 @@
         "oral"
       ],
       "presentation_languages": [
-        "en",
         "zh"
       ],
       "attention_notes": [
         "歷史資料回填：朝陽財金系官方頁列會議日期與投稿截止。"
       ],
-      "acceptance_notification_date": "",
-      "submission_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+      "submission_fee": "",
       "last_changed": "2026-07-21",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "registration_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 5,
         "max_score": 5,
@@ -1238,53 +1249,50 @@
         "商管"
       ],
       "presentation_formats": [
-        "oral",
         "other"
       ],
       "presentation_languages": [
-        "en",
         "zh"
       ],
       "attention_notes": [
         "論文投稿截止日為 2026-05-18；實際格式與議程請以主辦單位公告為準。"
       ],
-      "acceptance_notification_date": "",
-      "submission_fee": "",
-      "registration_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (22) The requested URL returned error: 404>",
+      "submission_fee": "",
+      "registration_fee": "",
       "last_changed": "2026-06-05",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁、投稿連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
-        "score": 4,
+        "score": 3,
         "max_score": 5,
-        "label": "資訊完整",
+        "label": "基本完整",
         "criteria": [
           "官方來源已確認",
           "日期與地點完整",
-          "投稿方式完整",
-          "領域與發表資訊完整"
+          "投稿方式完整"
         ]
       }
     },
@@ -1603,27 +1611,28 @@
       "link_health": {
         "homepage_url": {
           "url": "https://www.conference.url.tw/main/",
-          "status": "warning",
+          "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-03",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         "submission_url": {
           "url": "https://www.conference.url.tw/main/",
-          "status": "warning",
+          "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-03",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         },
         "registration_url": {
           "url": "https://www.conference.url.tw/main/",
-          "status": "warning",
+          "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-03",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       },
       "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
+      "link_status": "reported_broken",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -1678,21 +1687,21 @@
           "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 30
+          "consecutive_failures": 31
         },
         "submission_url": {
           "url": "http://papertone.net/",
           "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 30
+          "consecutive_failures": 31
         },
         "registration_url": {
           "url": "http://papertone.net/",
           "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 30
+          "consecutive_failures": 31
         }
       },
       "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
@@ -1727,53 +1736,53 @@
         "全球企業管理"
       ],
       "presentation_formats": [
-        "online",
-        "oral"
+        "oral",
+        "online"
       ],
       "presentation_languages": [
-        "en",
-        "zh"
+        "zh",
+        "en"
       ],
       "attention_notes": [
         "透過 Google 表單報名並上傳論文摘要。",
         "可選線上或現場報告，以及中文或英文場次。",
         "全文繳交截止日為 2026-05-21。"
       ],
-      "acceptance_notification_date": "",
-      "submission_fee": "",
-      "registration_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+      "submission_fee": "",
+      "registration_fee": "",
       "last_changed": "2026-11-04",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "registration_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 4,
         "max_score": 5,
@@ -1804,51 +1813,48 @@
         "經營管理"
       ],
       "presentation_formats": [
-        "other",
-        "poster"
+        "other"
       ],
       "presentation_languages": [
-        "en",
         "zh"
       ],
       "attention_notes": [
         "摘要投稿截止日為 2026-03-31；報名投稿請寄至主辦單位指定信箱。"
       ],
-      "acceptance_notification_date": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10000 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10001 milliseconds>",
       "last_changed": "2026-12-04",
       "change_status": "changed",
-      "change_label": "資訊異動",
-      "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁、投稿連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
-        "score": 4,
+        "score": 3,
         "max_score": 5,
-        "label": "資訊完整",
+        "label": "基本完整",
         "criteria": [
           "官方來源已確認",
           "日期與地點完整",
-          "投稿方式完整",
-          "領域與發表資訊完整"
+          "投稿方式完整"
         ]
       }
     },
@@ -2715,34 +2721,34 @@
         "風險管理"
       ],
       "presentation_formats": [
-        "online",
-        "oral"
+        "oral",
+        "online"
       ],
       "presentation_languages": [
-        "en",
-        "zh"
+        "zh",
+        "en"
       ],
       "attention_notes": [
         "摘要投稿截止日已展延至 2026-03-13，接受通知日為 2026-03-20。",
         "研討會採實體與線上同步，實體地點為中信金融管理學院。"
       ],
-      "submission_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds>",
+      "submission_fee": "",
       "last_changed": "2026-08-17",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://ifba.ctbc.edu.tw/ifba2026/website/index.html",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://forms.gle/Ro4fmxWc6sZhxkWU9",
@@ -2759,6 +2765,7 @@
           "consecutive_failures": 0
         }
       },
+      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 5,
         "max_score": 5,
@@ -2810,9 +2817,9 @@
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-04",
-      "change_status": "changed",
-      "change_label": "資訊異動",
-      "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
+      "change_status": "unchanged",
+      "change_label": "已檢查",
+      "change_summary": "",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
@@ -2878,7 +2885,7 @@
       "last_checked": "2026-12-03",
       "last_attempted_at": "2026-12-04",
       "check_status": "error",
-      "check_error": "<urlopen error curl: (28) Resolving timed out after 10002 milliseconds\ncurl: (6) Could not resolve host: bms.ocu.edu.tw\ncurl: (6) Could not resolve host: bms.ocu.edu.tw>",
+      "check_error": "<urlopen error curl: (28) Resolving timed out after 10000 milliseconds\ncurl: (28) Resolving timed out after 10001 milliseconds\ncurl: (28) Resolving timed out after 10000 milliseconds>",
       "submission_fee": "",
       "registration_fee": "",
       "last_changed": "2026-08-17",
@@ -2889,13 +2896,14 @@
       "link_health": {
         "homepage_url": {
           "url": "https://bms.ocu.edu.tw/p/412-1016-6104.php?Lang=zh-tw",
-          "status": "warning",
+          "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-03",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       },
       "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
+      "link_status": "reported_broken",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -2964,7 +2972,7 @@
           "status": "broken",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-10-12",
-          "consecutive_failures": 52
+          "consecutive_failures": 53
         }
       },
       "link_health_summary": "報名連結檢查異常；已連續失敗才會標示為失效。",
@@ -3219,40 +3227,36 @@
         "淨零政策"
       ],
       "presentation_formats": [
-        "online",
-        "oral",
-        "poster"
+        "oral"
       ],
       "presentation_languages": [
-        "en",
-        "ja",
         "zh"
       ],
       "attention_notes": [
         "投稿以電子郵件寄至 chapf.org@gmail.com 或 joy_hsu@nccu.edu.tw。",
         "轉知頁將投稿截止年份誤植為 112 年；依 2026 年新公告、星期與會議時序判定為 2026-11-06，建議投稿前再向主辦單位確認。"
       ],
-      "acceptance_notification_date": "2026-07-28",
-      "submission_fee": "",
-      "registration_fee": "",
       "last_checked": "2026-12-04",
       "last_attempted_at": "2026-12-04",
-      "check_status": "ok",
-      "check_error": "",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+      "submission_fee": "",
+      "registration_fee": "",
       "last_changed": "2026-11-26",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://www.acc.ntpu.edu.tw/news.php?id=69&ids=2",
-          "status": "ok",
+          "status": "warning",
           "last_attempted_at": "2026-12-04",
           "last_successful_at": "2026-12-04",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -3287,33 +3291,33 @@
         "oral"
       ],
       "presentation_languages": [
+        "en",
         "zh"
       ],
       "attention_notes": [
         "論文摘要與投稿人簡歷以電子郵件寄至 piokuo@live.nkuht.edu.tw。",
         "官方徵稿頁確認 2026-09-07 摘要截稿、2026-09-28 接受通知、2026-10-26 報告者註冊截止。"
       ],
-      "last_checked": "2026-12-03",
-      "last_attempted_at": "2026-12-04",
-      "check_status": "error",
-      "check_error": "<urlopen error curl: (22) The requested URL returned error: 404>",
       "submission_fee": "",
       "registration_fee": "",
+      "last_checked": "2026-12-04",
+      "last_attempted_at": "2026-12-04",
+      "check_status": "ok",
+      "check_error": "",
       "last_changed": "2026-09-25",
       "change_status": "unchanged",
-      "change_label": "檢查失敗",
-      "change_summary": "本次來源檢查失敗，保留前次資料。",
+      "change_label": "已檢查",
+      "change_summary": "",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://sca.nkuht.edu.tw/p/406-1026-42910%2Cr41.php?Lang=zh-tw",
-          "status": "warning",
+          "status": "ok",
           "last_attempted_at": "2026-12-04",
-          "last_successful_at": "2026-12-03",
-          "consecutive_failures": 1
+          "last_successful_at": "2026-12-04",
+          "consecutive_failures": 0
         }
       },
-      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -3907,6 +3911,8 @@
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
+      "auto_verify_status": "needs_review",
+      "auto_verify_note": "候選頁無法讀取：<urlopen error curl: (7) Failed to connect to ihp.knu.edu.tw port 80 after 640 ms: Could not connect to server>",
       "information_quality": {
         "score": 1,
         "max_score": 5,
@@ -4306,7 +4312,7 @@
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
       "last_checked": "2026-12-04",
-      "last_changed": "2026-12-03",
+      "last_changed": "2026-12-04",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4385,63 +4391,6 @@
       "is_stale": false,
       "auto_verify_status": "needs_review",
       "auto_verify_note": "未能自動確認舉辦日期。",
-      "information_quality": {
-        "score": 0,
-        "max_score": 5,
-        "label": "資料不足",
-        "criteria": []
-      }
-    },
-    {
-      "id": "organizer-www-management-org-tw-34159050",
-      "title": "115年年會（第9屆第3次會員代表大會）暨「AI時代對企業經營及管理教育的挑戰」研討會",
-      "organizer": "中華民國管理科學學會",
-      "homepage_url": "https://www.management.org.tw/news3_detail.php?nid=1464",
-      "submission_url": "https://www.management.org.tw/news3_detail.php?nid=1464",
-      "registration_url": "",
-      "event_start": "",
-      "event_end": "",
-      "location": "待確認",
-      "submission_deadline": "",
-      "submission_fee": "",
-      "registration_fee": "",
-      "publication_opportunities": [],
-      "fields": [
-        "待確認"
-      ],
-      "presentation_formats": [
-        "other"
-      ],
-      "presentation_languages": [
-        "unknown"
-      ],
-      "attention_notes": [
-        "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
-      ],
-      "last_checked": "2026-12-04",
-      "last_changed": "2026-12-04",
-      "change_status": "new",
-      "change_label": "候選新增",
-      "change_summary": "每日來源掃描發現的新候選項目。",
-      "review_status": "candidate",
-      "discovered_from_url": "https://www.management.org.tw/",
-      "evidence_sources": [
-        {
-          "name": "中華民國管理科學學會",
-          "url": "https://www.management.org.tw/",
-          "type": "scholarly"
-        }
-      ],
-      "evidence_source_count": 1,
-      "independent_source_count": 1,
-      "is_corroborated": false,
-      "first_seen": "2026-10-15",
-      "last_seen": "2026-12-04",
-      "candidate_status": "pending",
-      "review_notes": "",
-      "is_stale": false,
-      "auto_verify_status": "needs_review",
-      "auto_verify_note": "頁面文字無法確認候選標題。",
       "information_quality": {
         "score": 0,
         "max_score": 5,

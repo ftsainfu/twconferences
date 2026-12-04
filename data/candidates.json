@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04 05:02:07 UTC+08:00",
+  "generated_at": "2026-12-04 18:46:30 UTC+08:00",
   "candidates": [
     {
       "id": "reference-business-stust-edu-tw-13a51a40",
@@ -664,6 +664,8 @@
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
+      "auto_verify_status": "needs_review",
+      "auto_verify_note": "候選頁無法讀取：<urlopen error curl: (7) Failed to connect to ihp.knu.edu.tw port 80 after 640 ms: Could not connect to server>",
       "information_quality": {
         "score": 1,
         "max_score": 5,
@@ -1562,7 +1564,7 @@
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
       "last_checked": "2026-12-04",
-      "last_changed": "2026-12-03",
+      "last_changed": "2026-12-04",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1808,7 +1810,7 @@
       "last_seen": "2026-12-04",
       "candidate_status": "pending",
       "review_notes": "",
-      "is_stale": false,
+      "is_stale": true,
       "auto_verify_status": "needs_review",
       "auto_verify_note": "頁面文字無法確認候選標題。",
       "information_quality": {
