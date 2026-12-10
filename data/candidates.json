@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09 13:43:48 UTC+08:00",
+  "generated_at": "2026-12-10 17:35:38 UTC+08:00",
   "candidates": [
     {
       "id": "reference-business-stust-edu-tw-13a51a40",
@@ -112,7 +112,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -244,7 +244,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -367,7 +367,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -425,7 +425,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -465,7 +465,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -482,10 +482,12 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
+      "auto_verify_status": "needs_review",
+      "auto_verify_note": "候選頁無法讀取：<urlopen error curl: (6) Could not resolve host: sysi.nccu.edu.tw>",
       "information_quality": {
         "score": 2,
         "max_score": 5,
@@ -524,7 +526,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -541,7 +543,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -582,7 +584,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -599,7 +601,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -639,7 +641,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -656,7 +658,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -696,7 +698,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -713,7 +715,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -753,7 +755,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -770,7 +772,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -810,7 +812,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
+      "last_checked": "2026-12-10",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -827,7 +829,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1146,8 +1148,8 @@
       "attention_notes": [
         "由「逢甲大學商學院」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1164,7 +1166,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-07-16",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1313,8 +1315,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1330,7 +1332,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1557,8 +1559,8 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1574,7 +1576,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1614,8 +1616,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1631,7 +1633,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1840,8 +1842,8 @@
       "attention_notes": [
         "由「臺大管理論叢」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1858,7 +1860,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -1897,8 +1899,8 @@
       "attention_notes": [
         "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -1915,7 +1917,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -2031,7 +2033,7 @@
       "last_seen": "2026-12-09",
       "candidate_status": "pending",
       "review_notes": "",
-      "is_stale": false,
+      "is_stale": true,
       "auto_verify_status": "needs_review",
       "auto_verify_note": "未能自動確認舉辦日期。",
       "information_quality": {
@@ -2121,8 +2123,8 @@
       "attention_notes": [
         "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -2139,7 +2141,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -2178,8 +2180,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-09",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-10",
+      "last_changed": "2026-12-10",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -2195,7 +2197,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-10",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
