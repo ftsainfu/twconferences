@@ -1,31 +1,28 @@
 {
-  "generated_at": "2026-12-10 17:35:38 UTC+08:00",
+  "generated_at": "2026-12-12 19:06:26 UTC+08:00",
   "source_count": 91,
   "errors": [
-    "uch-2024-management-practice: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
-    "uch-2023-management-practice: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
     "papertone-2026-business-law: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
-    "uch-2026-management-practice: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
-    "ocu-2026-icbee: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "ctbc-2026-ifba: <urlopen error curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 18002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 18002 milliseconds with 0 bytes received>",
+    "chapf-2026-annual: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
     "nkuht-2026-tourism-hospitality-sustainability: <urlopen error curl: (22) The requested URL returned error: 404>",
     "papertone-2026-business-law.homepage_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
     "papertone-2026-business-law.submission_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
     "papertone-2026-business-law.registration_url: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
-    "ocu-2026-icbee.homepage_url: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
-    "ntub-2026-international-business-forum.registration_url: <urlopen error curl: (22) The requested URL returned error: 403>"
+    "ntub-2026-international-business-forum.registration_url: <urlopen error curl: (22) The requested URL returned error: 403>",
+    "nkuht-2026-tourism-hospitality-sustainability.homepage_url: <urlopen error curl: (22) The requested URL returned error: 404>"
   ],
   "warnings": [
     "organizer:開南大學商學院: <urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
-    "organizer:中華民國多國籍企業研究學會: <urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
+    "organizer:中華民國多國籍企業研究學會: <urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
     "reference:SSRN Conferences: <urlopen error curl: (22) The requested URL returned error: 403>",
-    "historical_backfill:中華民國多國籍企業研究學會活動資訊: <urlopen error curl: (28) Connection timed out after 10002 milliseconds>",
-    "historical_backfill:健行科技大學財務金融系研討會頁: <urlopen error curl: (28) Connection timed out after 10000 milliseconds>"
+    "historical_backfill:中華民國多國籍企業研究學會活動資訊: <urlopen error curl: (28) Connection timed out after 10002 milliseconds>"
   ],
   "health": {
     "status": "degraded",
-    "source_error_count": 6,
+    "source_error_count": 4,
     "link_error_count": 5,
-    "discovery_warning_count": 5,
+    "discovery_warning_count": 4,
     "verified_count": 48,
     "candidate_count": 16
   },
@@ -69,8 +66,8 @@
         "歷史資料回填：投稿截止日依 2025 TFA 官方公告延長至 2025-04-15。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-28",
@@ -82,22 +79,22 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnnews/39",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://forms.gle/cgC4o15jpjwHt6em8",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://forms.gle/pthg1Suuq9wQPS2t7",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -153,8 +150,8 @@
         "歷史資料回填：官方年會頁列投稿截止、入選通知與註冊截止日。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-28",
@@ -166,22 +163,22 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnmeeting_year_item/73",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.finance.org.tw/fnmeeting_year_item/73",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.finance.org.tw/fnmeeting_year_item/73",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -236,8 +233,8 @@
         "歷史資料回填：地點仍需補齊校名，日期與截止日先依官方公告建立年度分布。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-28",
@@ -249,22 +246,22 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnnews/21",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.finance.org.tw/fnnews/21",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.finance.org.tw/fnnews/21",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -313,11 +310,11 @@
         "歷史資料回填：明新官方公告列全文截稿、審查通知、報名期間與舉辦日期。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -326,22 +323,22 @@
         "homepage_url": {
           "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=47&id=25392",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=47&id=25392",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=47&id=25392",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -389,8 +386,8 @@
         "歷史資料回填：目前使用中華大學系所轉知頁作為日期來源，後續應補明新原始公告。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-07",
@@ -402,22 +399,22 @@
         "homepage_url": {
           "url": "https://dm.chu.edu.tw/p/404-1012-30155.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://dm.chu.edu.tw/p/404-1012-30155.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://dm.chu.edu.tw/p/404-1012-30155.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -465,8 +462,8 @@
       ],
       "acceptance_notification_date": "",
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-07-21",
@@ -478,22 +475,22 @@
         "homepage_url": {
           "url": "https://irnas.just.edu.tw/conference/2025/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://irnas.just.edu.tw/conference/2025/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://irnas.just.edu.tw/conference/2025/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -541,8 +538,8 @@
         "歷史資料回填：官方投稿系統頁列延長截稿、審查通知與活動日期。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-07-21",
@@ -554,22 +551,22 @@
         "homepage_url": {
           "url": "https://irnas.just.edu.tw/conference/public/confer2023/V_MR1",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://irnas.just.edu.tw/conference/2023/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://irnas.just.edu.tw/conference/2023/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -616,40 +613,39 @@
       "attention_notes": [
         "歷史資料回填：健行財金系官方頁列論文截稿、審查通知、報名截止與會議日期。"
       ],
-      "last_checked": "2026-12-09",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "error",
-      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "submission_fee": "",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "ok",
+      "check_error": "",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
-      "change_label": "檢查失敗",
-      "change_summary": "本次來源檢查失敗，保留前次資料。",
+      "change_label": "資訊異動",
+      "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://www.fd.uch.edu.tw/zh_tw/nmpas2024",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.fd.uch.edu.tw/zh_tw/nmpas2024",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.fd.uch.edu.tw/zh_tw/nmpas2024",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         }
       },
-      "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 5,
         "max_score": 5,
@@ -689,38 +685,38 @@
         "poster"
       ],
       "presentation_languages": [
+        "en",
         "zh"
       ],
       "attention_notes": [
         "歷史資料回填：投稿方式為 email，資料完整度會因 submission_url 非 http 連結而較低。"
       ],
-      "last_checked": "2026-12-09",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "error",
-      "check_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10003 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "submission_fee": "",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "ok",
+      "check_error": "",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
-      "change_label": "檢查失敗",
-      "change_summary": "本次來源檢查失敗，保留前次資料。",
+      "change_label": "資訊異動",
+      "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://www.im.uch.edu.tw/zh_tw/News/2023%E5%85%A8%E5%9C%8B%E7%AE%A1%E7%90%86%E5%AF%A6%E5%8B%99%E6%9A%A8%E5%AD%B8%E8%A1%93%E7%A0%94%E8%A8%8E%E6%9C%83-12429077",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://forms.gle/japLUYC91XC65e7r6",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
-      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 4,
         "max_score": 5,
@@ -766,8 +762,8 @@
       ],
       "acceptance_notification_date": "2024-11-02",
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-10-03",
@@ -779,22 +775,22 @@
         "homepage_url": {
           "url": "https://umf.yuntech.edu.tw/newsview_1517.html",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://umf.yuntech.edu.tw/newsview_1517.html",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://umf.yuntech.edu.tw/newsview_1517.html",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -845,8 +841,8 @@
       ],
       "acceptance_notification_date": "",
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-10-16",
@@ -858,22 +854,22 @@
         "homepage_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://fn.lhu.edu.tw/p/404-1008-17164.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -921,8 +917,8 @@
       ],
       "acceptance_notification_date": "",
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-07-21",
@@ -934,22 +930,22 @@
         "homepage_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://finance.cyut.edu.tw/p/404-1025-34618.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1006,8 +1002,8 @@
         "歷史資料回填：PCCU 官方頁列投稿方式、註冊費與全文繳交日期。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-03",
@@ -1019,22 +1015,22 @@
         "homepage_url": {
           "url": "https://crrmba.pccu.edu.tw/p/16-1188-110527.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://forms.gle/K66gtjxMYEt8o86M8",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://crrmba.pccu.edu.tw/p/16-1188-110527.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1099,8 +1095,8 @@
         "審查結果通知日期為 2026-09-15；研討會註冊截止日期為 2026-10-15，但目前未看到獨立報名頁。",
         "期刊轉投仍須依各刊格式與審查程序辦理，不代表研討會接受即保證刊登。"
       ],
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-10-22",
@@ -1112,15 +1108,15 @@
         "homepage_url": {
           "url": "https://taa2026.acc.scu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://taa2026.acc.scu.edu.tw/論文投稿",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1181,8 +1177,8 @@
         "合作期刊安排屬後續投稿與複審，不代表研討會接受即保證期刊刊登。"
       ],
       "acceptance_notification_date": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-09-30",
@@ -1194,22 +1190,22 @@
         "homepage_url": {
           "url": "https://review.management.ntu.edu.tw/news.aspx?lang=cht&pid=336",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://2026ntumr-jar.conf.tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://2026ntumr-jar.conf.tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1255,8 +1251,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-06-05",
@@ -1268,15 +1264,15 @@
         "homepage_url": {
           "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://management.nqu.edu.tw/p/406-1006-28000%2Cr17.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1323,11 +1319,11 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -1336,15 +1332,15 @@
         "homepage_url": {
           "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://acade.must.edu.tw/news/page.aspx?UnitID=52&id=30367",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1389,8 +1385,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-03",
@@ -1402,15 +1398,15 @@
         "homepage_url": {
           "url": "https://cmr-crrmkt.pccu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://cmr-crrmkt.pccu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1458,8 +1454,8 @@
         "提供中、英、日語發表場次，以及海報發表場次。"
       ],
       "acceptance_notification_date": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-06-05",
@@ -1471,22 +1467,22 @@
         "homepage_url": {
           "url": "https://basummit.dyu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://basummit.dyu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://basummit.dyu.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1532,8 +1528,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-20",
@@ -1545,15 +1541,15 @@
         "homepage_url": {
           "url": "https://ibm.nycu.edu.tw/2026-taiop-%E5%B9%B4%E6%9C%83%E6%9A%A8%E5%9C%8B%E9%9A%9B%E5%AD%B8%E8%A1%93%E7%A0%94%E8%A8%8E%E6%9C%83%EF%BD%9C%E5%85%AC%E9%96%8B%E5%BE%B5%E7%A8%BF/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://ibm.nycu.edu.tw/2026-taiop-%E5%B9%B4%E6%9C%83%E6%9A%A8%E5%9C%8B%E9%9A%9B%E5%AD%B8%E8%A1%93%E7%A0%94%E8%A8%8E%E6%9C%83%EF%BD%9C%E5%85%AC%E9%96%8B%E5%BE%B5%E7%A8%BF/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1597,11 +1593,11 @@
         "審查通過者須依主辦單位期限繳交登記費與上傳收據。"
       ],
       "acceptance_notification_date": "2026-05-15",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -1610,22 +1606,22 @@
         "homepage_url": {
           "url": "https://www.conference.url.tw/main/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.conference.url.tw/main/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.conference.url.tw/main/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1671,7 +1667,7 @@
         "須附中英文摘要各一份，各約 300 字以內，並附 3 到 5 個中英文關鍵詞。"
       ],
       "last_checked": "2026-11-03",
-      "last_attempted_at": "2026-12-10",
+      "last_attempted_at": "2026-12-12",
       "check_status": "error",
       "check_error": "<urlopen error curl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net\ncurl: (6) Could not resolve host: papertone.net>",
       "last_changed": "2026-08-17",
@@ -1683,23 +1679,23 @@
         "homepage_url": {
           "url": "http://papertone.net/",
           "status": "broken",
-          "last_attempted_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 37
+          "consecutive_failures": 38
         },
         "submission_url": {
           "url": "http://papertone.net/",
           "status": "broken",
-          "last_attempted_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 37
+          "consecutive_failures": 38
         },
         "registration_url": {
           "url": "http://papertone.net/",
           "status": "broken",
-          "last_attempted_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-11-03",
-          "consecutive_failures": 37
+          "consecutive_failures": 38
         }
       },
       "link_health_summary": "會議主頁、投稿連結、報名連結檢查異常；已連續失敗才會標示為失效。",
@@ -1749,8 +1745,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-09",
@@ -1762,22 +1758,22 @@
         "homepage_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://ib.mcu.edu.tw/en/2025/12/24/the-21st-academic-conference-on-economics-international-trade-and-global-business-management/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1822,11 +1818,11 @@
         "摘要投稿截止日為 2026-03-31；報名投稿請寄至主辦單位指定信箱。"
       ],
       "acceptance_notification_date": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -1835,15 +1831,15 @@
         "homepage_url": {
           "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://management.fgu.edu.tw/zh_tw/honor/-7896621",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1889,8 +1885,8 @@
       ],
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-06-08",
@@ -1902,15 +1898,15 @@
         "homepage_url": {
           "url": "https://sites.google.com/ntub.edu.tw/cbpm-2025/%E9%A6%96%E9%A0%81?authuser=1",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://sites.google.com/ntub.edu.tw/cbpm-2025/%E9%A6%96%E9%A0%81?authuser=1",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -1958,8 +1954,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-28",
@@ -1971,22 +1967,22 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnmeeting_year_item/77",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://cmt3.research.microsoft.com/TFA2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.finance.org.tw/fnmeeting_year_item/77",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2034,11 +2030,11 @@
       ],
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -2047,22 +2043,22 @@
         "homepage_url": {
           "url": "https://ba.stust.edu.tw/tc/news/63-91967-n",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://ba.stust.edu.tw/tc/news/63-91967-n",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://ba.stust.edu.tw/tc/news/63-91967-n",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2113,8 +2109,8 @@
         "海報說明各研討會主題之論文全文以英文書寫、英文發表，且錄取者須出席發表。",
         "全文投稿方式為寄送 E-mail 至 stust_cob2@stust.edu.tw；右側 QR code／Google Form 為 Online Registration 表單，表單包含作者與論文題名欄位。"
       ],
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-11-12",
@@ -2126,22 +2122,22 @@
         "homepage_url": {
           "url": "https://business.stust.edu.tw/tc/node/2026Conference",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://business.stust.edu.tw/tc/node/2026Conference",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://docs.google.com/forms/d/1a1leUXF6TmnUeB2dAm-cjTfMmf1NnQsKkCHjHVp9lUs/preview",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2187,8 +2183,8 @@
       "acceptance_notification_date": "2026-05-29",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-17",
@@ -2200,22 +2196,22 @@
         "homepage_url": {
           "url": "https://sites.google.com/gs.takming.edu.tw/2026conference",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://forms.gle/PaahLU8BrptiQB7ZA",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://forms.gle/PaahLU8BrptiQB7ZA",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2265,11 +2261,11 @@
       ],
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -2278,22 +2274,22 @@
         "homepage_url": {
           "url": "https://conf.meiho.edu.tw/Public/ActSym/ActSymList.aspx",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://conf.meiho.edu.tw/Public/ActSym/ActSymFile.aspx?CN_Code=115015&CN_DateE=&CN_DateS=&CN_PlaceType=&CN_Theme=&PgIndex=0",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://conf.meiho.edu.tw/Public/ActSym/ActSymList.aspx",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2345,8 +2341,8 @@
       ],
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-11-24",
@@ -2358,22 +2354,22 @@
         "homepage_url": {
           "url": "https://ihc.fy.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://ihc.fy.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://ihc.fy.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2422,8 +2418,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-06-26",
@@ -2435,22 +2431,22 @@
         "homepage_url": {
           "url": "https://www.apfita.org/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.apfita.org/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.apfita.org/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2500,8 +2496,8 @@
         "依使用者回報 #5 修正：原報名網址誤連至 2023 年論文頁。"
       ],
       "acceptance_notification_date": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-10-04",
@@ -2513,22 +2509,22 @@
         "homepage_url": {
           "url": "https://iclt.info/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://forms.gle/jnzznqtFVk4tiw5V6",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://iclt.info/registration",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2578,8 +2574,8 @@
         "舉辦地點為景文科技大學行政大樓 5 樓。"
       ],
       "submission_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-17",
@@ -2591,22 +2587,22 @@
         "homepage_url": {
           "url": "https://irnas.just.edu.tw/conference/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://irnas.just.edu.tw/conference/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://irnas.just.edu.tw/conference/2026/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2647,47 +2643,47 @@
         "oral"
       ],
       "presentation_languages": [
+        "en",
         "zh"
       ],
       "attention_notes": [
         "官方頁列示 2026-04-01 全文截稿、2026-04-14 審查結果公告、2026-04-21 定稿與報名截止。",
         "會議地點為健行科技大學。"
       ],
-      "last_checked": "2026-12-09",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "error",
-      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "submission_fee": "",
       "registration_fee": "",
-      "last_changed": "2026-12-09",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "ok",
+      "check_error": "",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
-      "change_label": "檢查失敗",
-      "change_summary": "本次來源檢查失敗，保留前次資料。",
+      "change_label": "資訊異動",
+      "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://www.mdm.uch.edu.tw/zh_tw/MENUCONF/conference",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://forms.gle/HEVcvoMZ7UDQJGtC9",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.mdm.uch.edu.tw/zh_tw/MENUCONF/conference",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         }
       },
-      "link_health_summary": "會議主頁、報名連結檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 4,
         "max_score": 5,
@@ -2722,50 +2718,51 @@
         "風險管理"
       ],
       "presentation_formats": [
-        "online",
-        "oral"
+        "oral",
+        "online"
       ],
       "presentation_languages": [
-        "en",
-        "zh"
+        "zh",
+        "en"
       ],
       "attention_notes": [
         "摘要投稿截止日已展延至 2026-03-13，接受通知日為 2026-03-20。",
         "研討會採實體與線上同步，實體地點為中信金融管理學院。"
       ],
-      "submission_fee": "",
       "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "ok",
-      "check_error": "",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Operation timed out after 18002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 18002 milliseconds with 0 bytes received\ncurl: (28) Operation timed out after 18002 milliseconds with 0 bytes received>",
+      "submission_fee": "",
       "last_changed": "2026-08-17",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://ifba.ctbc.edu.tw/ifba2026/website/index.html",
-          "status": "ok",
-          "last_attempted_at": "2026-12-10",
+          "status": "warning",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-12-10",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         },
         "submission_url": {
           "url": "https://forms.gle/Ro4fmxWc6sZhxkWU9",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://forms.gle/3SU1f2f54gangqCX7",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
+      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 5,
         "max_score": 5,
@@ -2812,11 +2809,11 @@
         "全文以電子郵件寄至 isrc@gm.chihlee.edu.tw；主辦單位未提供獨立投稿表單網址。",
         "最佳論文獎新台幣 8,000 元，優秀論文獎新台幣 5,000 元。"
       ],
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
-      "last_changed": "2026-12-10",
+      "last_changed": "2026-12-12",
       "change_status": "changed",
       "change_label": "資訊異動",
       "change_summary": "來源頁面內容有異動，請檢查主辦單位最新公告。",
@@ -2825,8 +2822,8 @@
         "homepage_url": {
           "url": "https://bm100.chihlee.edu.tw/p/403-1023-11-1.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -2867,8 +2864,8 @@
         "oral"
       ],
       "presentation_languages": [
-        "zh",
-        "en"
+        "en",
+        "zh"
       ],
       "publication_opportunities": [
         {
@@ -2882,28 +2879,26 @@
         "官方頁列示 2026-03-31 全文截稿、2026-04-10 接受通知、2026-04-24 舉辦。",
         "投稿須將電子檔寄至 ICBEE@ocu.edu.tw，另依官方規定繳交紙本資料。"
       ],
-      "last_checked": "2026-12-03",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "error",
-      "check_error": "<urlopen error curl: (28) Connection timed out after 10001 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "submission_fee": "",
       "registration_fee": "",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "ok",
+      "check_error": "",
       "last_changed": "2026-08-17",
       "change_status": "unchanged",
-      "change_label": "檢查失敗",
-      "change_summary": "本次來源檢查失敗，保留前次資料。",
+      "change_label": "已檢查",
+      "change_summary": "",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://bms.ocu.edu.tw/p/412-1016-6104.php?Lang=zh-tw",
-          "status": "broken",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-03",
-          "consecutive_failures": 8
+          "status": "ok",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
+          "consecutive_failures": 0
         }
       },
-      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
-      "link_status": "reported_broken",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -2950,8 +2945,8 @@
       ],
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-11-16",
@@ -2963,16 +2958,16 @@
         "homepage_url": {
           "url": "https://ib.ntub.edu.tw/p/404-1039-116270.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://www.beclass.com/rid=30525cf69a65253dcf52",
           "status": "broken",
-          "last_attempted_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-10-12",
-          "consecutive_failures": 59
+          "consecutive_failures": 60
         }
       },
       "link_health_summary": "報名連結檢查異常；已連續失敗才會標示為失效。",
@@ -3020,8 +3015,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-08-17",
@@ -3033,8 +3028,8 @@
         "homepage_url": {
           "url": "https://bm.mcut.edu.tw/p/405-1046-75405,c3112.php?Lang=zh-tw",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3080,8 +3075,8 @@
       "acceptance_notification_date": "2026-09-25",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-10-24",
@@ -3093,22 +3088,22 @@
         "homepage_url": {
           "url": "https://ssim2026.cyut.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://ssim2026.cyut.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://ssim2026.cyut.edu.tw/",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3164,8 +3159,8 @@
       "acceptance_notification_date": "",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_attempted_at": "2026-12-12",
       "check_status": "ok",
       "check_error": "",
       "last_changed": "2026-12-09",
@@ -3177,22 +3172,22 @@
         "homepage_url": {
           "url": "https://crr.proj.nthu.edu.tw/zh/events/2026-international-conference-on-resilience-and-management",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://residemyedu.wixsite.com/icrm2026/call-for-papers",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "registration_url": {
           "url": "https://crr.proj.nthu.edu.tw/zh/events/2026-international-conference-on-resilience-and-management",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3227,40 +3222,36 @@
         "淨零政策"
       ],
       "presentation_formats": [
-        "online",
-        "oral",
-        "poster"
+        "oral"
       ],
       "presentation_languages": [
-        "en",
-        "ja",
         "zh"
       ],
       "attention_notes": [
         "投稿以電子郵件寄至 chapf.org@gmail.com 或 joy_hsu@nccu.edu.tw。",
         "轉知頁將投稿截止年份誤植為 112 年；依 2026 年新公告、星期與會議時序判定為 2026-11-06，建議投稿前再向主辦單位確認。"
       ],
-      "acceptance_notification_date": "2026-07-28",
+      "last_checked": "2026-12-10",
+      "last_attempted_at": "2026-12-12",
+      "check_status": "error",
+      "check_error": "<urlopen error curl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds\ncurl: (28) Connection timed out after 10002 milliseconds>",
       "submission_fee": "",
       "registration_fee": "",
-      "last_checked": "2026-12-10",
-      "last_attempted_at": "2026-12-10",
-      "check_status": "ok",
-      "check_error": "",
       "last_changed": "2026-12-08",
       "change_status": "unchanged",
-      "change_label": "已檢查",
-      "change_summary": "",
+      "change_label": "檢查失敗",
+      "change_summary": "本次來源檢查失敗，保留前次資料。",
       "review_status": "verified",
       "link_health": {
         "homepage_url": {
           "url": "https://www.acc.ntpu.edu.tw/news.php?id=69&ids=2",
-          "status": "ok",
-          "last_attempted_at": "2026-12-10",
+          "status": "warning",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-12-10",
-          "consecutive_failures": 0
+          "consecutive_failures": 1
         }
       },
+      "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -3302,7 +3293,7 @@
         "官方徵稿頁確認 2026-09-07 摘要截稿、2026-09-28 接受通知、2026-10-26 報告者註冊截止。"
       ],
       "last_checked": "2026-12-09",
-      "last_attempted_at": "2026-12-10",
+      "last_attempted_at": "2026-12-12",
       "check_status": "error",
       "check_error": "<urlopen error curl: (22) The requested URL returned error: 404>",
       "submission_fee": "",
@@ -3315,13 +3306,14 @@
       "link_health": {
         "homepage_url": {
           "url": "https://sca.nkuht.edu.tw/p/406-1026-42910%2Cr41.php?Lang=zh-tw",
-          "status": "warning",
-          "last_attempted_at": "2026-12-10",
+          "status": "broken",
+          "last_attempted_at": "2026-12-12",
           "last_successful_at": "2026-12-09",
-          "consecutive_failures": 1
+          "consecutive_failures": 2
         }
       },
       "link_health_summary": "會議主頁檢查異常；已連續失敗才會標示為失效。",
+      "link_status": "reported_broken",
       "information_quality": {
         "score": 3,
         "max_score": 5,
@@ -3387,7 +3379,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-06-20",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -3402,15 +3394,15 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnnews/51",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.finance.org.tw/fnnews/51",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3481,7 +3473,7 @@
       "independent_source_count": 2,
       "is_corroborated": true,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -3496,15 +3488,15 @@
         "homepage_url": {
           "url": "https://www.finance.org.tw/fnnews/52",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.finance.org.tw/fnnews/52",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3566,7 +3558,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -3581,15 +3573,15 @@
         "homepage_url": {
           "url": "https://www.csim.org.tw/news/8304",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.csim.org.tw/news/8304",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3650,7 +3642,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-11-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "auto_verified",
       "review_notes": "",
       "is_stale": false,
@@ -3665,15 +3657,15 @@
         "homepage_url": {
           "url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         },
         "submission_url": {
           "url": "https://www.nstc.gov.tw/folksonomy/detail/cb75f613-af22-455b-8785-4be3c7ae0f1b?l=ch",
           "status": "ok",
-          "last_attempted_at": "2026-12-10",
-          "last_successful_at": "2026-12-10",
+          "last_attempted_at": "2026-12-12",
+          "last_successful_at": "2026-12-12",
           "consecutive_failures": 0
         }
       },
@@ -3716,7 +3708,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -3733,7 +3725,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -3777,7 +3769,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-05",
       "change_status": "new",
       "change_label": "候選新增",
@@ -3794,7 +3786,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-05",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -3835,7 +3827,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -3852,7 +3844,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -3892,7 +3884,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -3909,7 +3901,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -3949,7 +3941,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -3966,7 +3958,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4006,7 +3998,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -4023,7 +4015,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4063,7 +4055,7 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
+      "last_checked": "2026-12-12",
       "last_changed": "2026-06-07",
       "change_status": "new",
       "change_label": "候選新增",
@@ -4080,7 +4072,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-06-07",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4119,8 +4111,8 @@
       "attention_notes": [
         "由「逢甲大學商學院」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4137,7 +4129,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-07-16",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4176,8 +4168,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4193,7 +4185,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-04",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4311,8 +4303,8 @@
       "attention_notes": [
         "由外部研討會資訊站「國立虎尾科技大學財務金融系商管研討會資訊網」每日比對發現，須回到主辦單位官方頁確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4328,7 +4320,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-08-17",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4368,8 +4360,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4385,7 +4377,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-06",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4424,8 +4416,8 @@
       "attention_notes": [
         "由「臺大管理論叢」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4442,7 +4434,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-21",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4481,8 +4473,8 @@
       "attention_notes": [
         "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4499,7 +4491,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-10-22",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4538,8 +4530,8 @@
       "attention_notes": [
         "由「中華民國管理科學學會」官方網站每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4556,7 +4548,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-12-08",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
@@ -4595,8 +4587,8 @@
       "attention_notes": [
         "由常態性研討會或主辦單位官方頁每日掃描發現，已通過正式研討會初步篩選，仍待人工確認日期、投稿與發表形式。"
       ],
-      "last_checked": "2026-12-10",
-      "last_changed": "2026-12-10",
+      "last_checked": "2026-12-12",
+      "last_changed": "2026-12-12",
       "change_status": "new",
       "change_label": "候選新增",
       "change_summary": "每日來源掃描發現的新候選項目。",
@@ -4612,7 +4604,7 @@
       "independent_source_count": 1,
       "is_corroborated": false,
       "first_seen": "2026-12-09",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-12",
       "candidate_status": "pending",
       "review_notes": "",
       "is_stale": false,
